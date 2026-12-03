@@ -1,0 +1,355 @@
+{
+    "source": {
+        "id": "interview-mediasi-adat",
+        "title": "daftar pertanyaan penelitian mediasi.docx",
+        "kind": "questionnaire",
+        "imported_on": "2026-11-14",
+        "sha256": "b8ec528a16d03f16549343dcaa4fd3f04b5dea5f5df2c3b2006a6161edfcfba2",
+        "interviewee": null,
+        "interview_date": null
+    },
+    "sections": [
+        {
+            "id": "a",
+            "title": "A. Profil Narasumber & Kedudukan Adat",
+            "keywords": [
+                "niniak",
+                "ninik",
+                "mamak",
+                "datuk",
+                "kewenangan",
+                "petatah",
+                "petitih"
+            ],
+            "questions": [
+                {
+                    "id": "q-01",
+                    "paragraph": 2,
+                    "question": "Sejak kapan Bapak/Datuk menjabat sebagai Niniak Mamak/Datuk, dan apa saja tugas serta kewenangan adat yang melekat pada jabatan tersebut?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-02",
+                    "paragraph": 3,
+                    "question": "Dalam struktur adat Nagari, siapa saja pihak yang biasanya terlibat ketika terjadi sengketa dalam keluarga (kaum)?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-03",
+                    "paragraph": 4,
+                    "question": "Apa saja sumber hukum adat (petatah-petitih, mamangan, atau aturan Nagari) yang menjadi rujukan Bapak/Datuk dalam menyelesaikan sengketa?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "b",
+            "title": "B. Praktik Penyelesaian Sengketa Adat (Mediasi Adat)",
+            "keywords": [
+                "mediasi",
+                "adat",
+                "musyawarah",
+                "mufakat",
+                "balai",
+                "gadang",
+                "surau",
+                "sanksi",
+                "kesepakatan"
+            ],
+            "questions": [
+                {
+                    "id": "q-04",
+                    "paragraph": 6,
+                    "question": "Bagaimana prosedur atau tahapan penyelesaian sengketa yang biasa Bapak/Datuk tempuh — mulai dari laporan pihak keluarga, pemanggilan, hingga musyawarah mufakat?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-05",
+                    "paragraph": 7,
+                    "question": "Dalam forum apa musyawarah itu dilakukan (misalnya di balai adat, rumah gadang, atau surau), dan siapa yang berperan sebagai penengah?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-06",
+                    "paragraph": 8,
+                    "question": "Prinsip adat apa yang paling sering Bapak/Datuk kedepankan agar kedua pihak mau berdamai (misalnya \"nan elok dipakai, nan buruak dibuang\")?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-07",
+                    "paragraph": 9,
+                    "question": "Bagaimana bentuk kesepakatan yang dihasilkan — lisan, tertulis, atau dengan saksi adat? Apakah ada dokumen/berita acara?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-08",
+                    "paragraph": 10,
+                    "question": "Apa sanksi atau konsekuensi adat jika salah satu pihak melanggar kesepakatan musyawarah?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "c",
+            "title": "C. Sengketa Perceraian",
+            "keywords": [
+                "perceraian",
+                "cerai",
+                "isiah",
+                "hak",
+                "asuh",
+                "nafkah"
+            ],
+            "questions": [
+                {
+                    "id": "q-09",
+                    "paragraph": 12,
+                    "question": "Apakah sengketa perceraian (perceraian adat/\"cerai hiduik\") pernah diselesaikan melalui musyawarah adat di Nagari ini? Bagaimana kasusnya?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-10",
+                    "paragraph": 13,
+                    "question": "Apa peran Niniak Mamak ketika terjadi konflik suami-istri yang berujung pada keinginan bercerai — apakah sebagai pendamai, penasihat, atau pemberi restu adat?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-11",
+                    "paragraph": 14,
+                    "question": "Dalam kasus perceraian, bagaimana adat mengatur hak asuh anak, nafkah, dan hubungan kekerabatan pasca-perceraian?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-12",
+                    "paragraph": 15,
+                    "question": "Apakah ada upaya adat untuk mendamaikan (isiah) sebelum perkara dibawa ke Pengadilan Agama? Sejauh mana keberhasilannya?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "d",
+            "title": "D. Sengketa Harta Warisan (Pusako)",
+            "keywords": [
+                "waris",
+                "warisan",
+                "pusako",
+                "tinggi",
+                "rendah",
+                "faraidh"
+            ],
+            "questions": [
+                {
+                    "id": "q-13",
+                    "paragraph": 17,
+                    "question": "Bagaimana adat Minangkabau di Nagari ini mengatur pembagian harta pusako tinggi dan pusako rendah?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-14",
+                    "paragraph": 18,
+                    "question": "Sengketa warisan seperti apa yang paling sering terjadi, dan bagaimana Bapak/Datuk menyelesaikannya melalui musyawarah?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-15",
+                    "paragraph": 19,
+                    "question": "Apakah penyelesaian sengketa warisan secara adat pernah berbenturan dengan ketentuan hukum Islam (faraidh) atau putusan Pengadilan Agama? Bagaimana Bapak/Datuk menyikapinya?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-16",
+                    "paragraph": 20,
+                    "question": "Dalam praktiknya, apakah masyarakat lebih dulu datang ke Datuk atau langsung ke Pengadilan Agama ketika terjadi sengketa warisan?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "e",
+            "title": "E. Sengketa Harta Bersama (Gono-Gini)",
+            "keywords": [
+                "harta",
+                "bersama",
+                "gono",
+                "gini"
+            ],
+            "questions": [
+                {
+                    "id": "q-17",
+                    "paragraph": 22,
+                    "question": "Apakah dikenal konsep harta bersama (gono-gini) dalam adat Nagari? Bagaimana pembagiannya jika terjadi perceraian?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-18",
+                    "paragraph": 23,
+                    "question": "Bagaimana Bapak/Datuk memediasi sengketa harta bersama antara suami-istri yang hendak bercerai, terutama menyangkut harta yang diperoleh selama perkawinan?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-19",
+                    "paragraph": 24,
+                    "question": "Apakah ada perbedaan pandangan antara adat dan hukum negara dalam pembagian harta bersama, dan bagaimana hal itu diselesaikan?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "f",
+            "title": "F. Sengketa Perkawinan (Sebelum & Sesudah Akad)",
+            "keywords": [
+                "perkawinan",
+                "akad",
+                "mahar",
+                "sasuku",
+                "kawin",
+                "nikah",
+                "sirih",
+                "restu"
+            ],
+            "questions": [
+                {
+                    "id": "q-20",
+                    "paragraph": 26,
+                    "question": "Apakah Bapak/Datuk terlibat dalam proses pra-perkawinan (misalnya menyelesaikan perselisihan antarkeluarga calon pengantin, masalah mahar, atau larangan kawin sasuku)?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-21",
+                    "paragraph": 27,
+                    "question": "Bagaimana adat menyelesaikan kasus kawin sasuku, kawin lari, atau pernikahan tanpa restu keluarga?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-22",
+                    "paragraph": 28,
+                    "question": "Apakah ada praktik \"kawin sirih\" atau pernikahan yang hanya sah secara adat namun belum tercatat di KUA/Pengadilan Agama? Bagaimana sikap adat terhadap hal ini?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "g",
+            "title": "G. Kasus Adat Lain yang Berpotensi Diselesaikan Non-Litigasi",
+            "keywords": [
+                "ulayat",
+                "tanah",
+                "sawah",
+                "utang",
+                "piutang",
+                "antarkaum"
+            ],
+            "questions": [
+                {
+                    "id": "q-23",
+                    "paragraph": 30,
+                    "question": "Sengketa adat lain apa saja yang biasa diselesaikan melalui mediasi adat (misalnya sengketa tanah ulayat, batas sawah, utang-piutang, atau sengketa antarkaum)?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-24",
+                    "paragraph": 31,
+                    "question": "Apakah ada kasus yang menurut Bapak/Datuk tidak boleh diselesaikan secara adat dan harus dibawa ke pengadilan? Mengapa?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "h",
+            "title": "H. Integrasi dengan Hukum Islam dan Hukum Negara",
+            "keywords": [
+                "islam",
+                "negara",
+                "sulh",
+                "islah",
+                "kua",
+                "integrasi",
+                "otonomi",
+                "legitimasi"
+            ],
+            "questions": [
+                {
+                    "id": "q-25",
+                    "paragraph": 33,
+                    "question": "Menurut Bapak/Datuk, sejauh mana nilai-nilai adat Nagari (musyawarah mufakat) sejalan dengan prinsip hukum Islam (sulh/islah) dan hukum negara dalam penyelesaian sengketa keluarga?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-26",
+                    "paragraph": 34,
+                    "question": "Apakah Bapak/Datuk pernah berkoordinasi dengan Pengadilan Agama, KUA, atau instansi pemerintah dalam menyelesaikan sengketa warga?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-27",
+                    "paragraph": 35,
+                    "question": "Apa harapan Bapak/Datuk terhadap gagasan \"Klinik Adat / Pusat Mediasi Berbasis Nagari\" yang memadukan adat, hukum Islam, dan hukum negara? Apa syarat agar model ini diterima masyarakat adat?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-28",
+                    "paragraph": 36,
+                    "question": "Apa kekhawatiran Bapak/Datuk jika mediasi adat diformalkan dalam sistem peradilan — misalnya terkait otonomi adat, legitimasi keputusan, atau akuntabilitas?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        },
+        {
+            "id": "i",
+            "title": "I. Tantangan & Rekomendasi",
+            "keywords": [
+                "tantangan",
+                "rekomendasi",
+                "urbanisasi",
+                "generasi",
+                "digital",
+                "platform"
+            ],
+            "questions": [
+                {
+                    "id": "q-29",
+                    "paragraph": 38,
+                    "question": "Apa tantangan terbesar dalam menyelesaikan sengketa keluarga secara adat saat ini (misalnya generasi muda kurang memahami adat, urbanisasi, atau lemahnya otoritas Datuk)?",
+                    "answer": null,
+                    "reviewed": false
+                },
+                {
+                    "id": "q-30",
+                    "paragraph": 39,
+                    "question": "Apa saran Bapak/Datuk agar mediasi adat di Nagari dapat lebih efektif, akuntabel, dan diakui oleh negara — termasuk jika dibuat platform digital (\"e-Klinik Adat\")?",
+                    "answer": null,
+                    "reviewed": false
+                }
+            ]
+        }
+    ]
+}

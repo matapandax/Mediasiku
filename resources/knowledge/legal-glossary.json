@@ -1,0 +1,1022 @@
+[
+    {
+        "instruction": "Jelaskan makna dari asas hukum Actori In Cumbit Probatio.",
+        "context": "Glosarium Hukum / Hukum Acara Perdata",
+        "response": "Actori In Cumbit Probatio adalah asas dalam hukum acara perdata yang secara harfiah berarti siapa yang menggugat dialah yang wajib membuktikan. Asas ini dikenal dalam hukum acara perdata dan secara eksplisit diatur dalam Pasal 163 HIR/283 RBg dan Pasal 1863 KUHPerdata. Ketentuan dalam pasal-pasal tersebut menetapkan bawa yang diembani kewajiban untuk membuktikan adalah pihak yang mendalilkan bahwa ia mempunyai hak atau untuk mengukuhkan haknya sendiri ataupun membantah suatu hak orang lain yang menunjuk pada suatu peristiwa."
+    },
+    {
+        "instruction": "Jelaskan makna dari asas hukum Actori Incumbit Onus Probandi.",
+        "context": "Glosarium Hukum / Hukum Acara Pidana",
+        "response": "Actori In Cumbit Onus Probandi adalah asas dalam hukum acara pidana yang berarti siapa yang menuntut, dialah yang wajib membuktikan. Asas ini serupa dengan asas dalam hukum acara perdata, Actori Incumbit Probatio. Dalam konteks hukum pidana, yang melakukan penuntutan adalah jaksa penuntut umum sehingga jaksa penuntut umumlah yang diwajibkan membuktikan kesalahan terdakwa. Kelanjutan dari asas Actori In Combit Onus Probandi adalah Actore Non Probante, Reus Absolvitur yang berarti jika tidak dapat dibuktikan, terdakwa harus dibebaskan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Administrasi Pengajuan Upaya Hukum Kasasi dan/atau Peninjauan Kembali secara Elektronik?",
+        "context": "Glosarium Hukum / Perma Nomor 6 Tahun 2022",
+        "response": "Serangkaian proses pengajuan dan penerimaan upaya hukum kasasi dan/atau peninjauan kembali, penerimaan pembayaran biaya upaya hukum, penyimpanan dan pengelolaan dokumen elektronik, pengiriman dokumen elektronik perkara dari pengadilan pengaju, penerimaan dan penomoran perkara oleh Mahkamah Agung, penunjukan Majelis Hakim Agung, penunjukan Panitera/Panitera Pengganti, penetapan hari sidang, serta pengiriman salinan petikan dan/atau putusan ke Pengadilan Pengaju secara elektronik."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Advokat.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 18 Tahun 2003",
+        "response": "Advokat adalah orang yang berprofesi memberi jasa hukum, baik di dalam maupun di luar pengadilan yang memenuhi persyaratan berdasarkan ketentuan Undang-Undang Nomor 18 Tahun 2003 Tentang Advokat."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Advokat Asing.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 18 Tahun 2003",
+        "response": "Advokat Asing adalah advokat berkewarganegaraan asing yang menjalankan profesinya di wilayah negara Republik Indonesia berdasarkan persyaratan ketentuan peraturan perundang-undangan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Akad Ekonomi Syariah.",
+        "context": "Glosarium Hukum / Perma Nomor 14 Tahun 2016",
+        "response": "Akad Ekonomi Syariah adalah perbuatan hukum yang dilakukan oleh dua pihak atau lebih atas dasar sukarela yang menimbulkan hak dan kewajiban berdasarkan prinsip syariah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Akta kompromis.",
+        "context": "Glosarium Hukum / Arbitrase",
+        "response": "Akta kompromis adalah perjanjian arbitrase yang dibuat setelah timbul sengketa atau perselisihan, bukan sebagai bagian dari perjanjian pokok. Perjanjian ini bersifat terpisah dan berdiri sendiri, digunakan untuk menyelesaikan perselisihan yang telah muncul, dan tetap berlaku walaupun perjanjian pokok ditolak atau dibatalkan. Akta ini harus memenuhi syarat-syarat sahnya perjanjian, termasuk adanya persetujuan, objek yang jelas, dan sebab yang halal."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Akta Pemberian Hak Tanggungan (APHT).",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Akta Pemberian Hak Tanggungan (APHT) adalah akta PPAT yang berisi pemberian Hak Tanggungan kepada kreditor tertentu sebagai jaminan untuk pelunasan piutangnya."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Akta Perdamaian.",
+        "context": "Glosarium Hukum / Perma Nomor 1 Tahun 2016",
+        "response": "Akta Perdamaian adalah akta yang memuat isi naskah perdamaian dan putusan Hakim yang menguatkan Kesepakatan Perdamaian."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Anak yang Berhadapan dengan Hukum.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Anak yang Berhadapan dengan Hukum adalah anak yang berkonflik dengan hukum, anak yang menjadi korban tindak pidana, dan anak yang menjadi saksi tindak pidana."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Anak yang Berkonflik dengan Hukum.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Anak yang Berkonflik dengan Hukum yang selanjutnya disebut Anak adalah anak yang telah berumur 12 (dua belas) tahun, tetapi belum berumur 18 (delapan belas) tahun yang diduga melakukan tindak pidana."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Anak yang Menjadi Korban Tindak Pidana.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Anak yang Menjadi Korban Tindak Pidana yang selanjutnya disebut Anak Korban adalah anak yang belum berumur 18 (delapan belas) tahun yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang disebabkan oleh tindak pidana."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Anak yang Menjadi Saksi Tindak Pidana.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Anak yang Menjadi Saksi Tindak Pidana yang selanjutnya disebut Anak Saksi adalah anak yang belum berumur 18 (delapan belas) tahun yang dapat memberikan keterangan guna kepentingan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu perkara pidana yang didengar, dilihat, dan/atau dialaminya sendiri."
+    },
+    {
+        "instruction": "Sebutkan dan jelaskan Asas Penyelenggaraan Kekuasaan Kehakiman.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Asas Penyelenggaraan Kekuasaan Kehakiman meliputi: 1) Peradilan dilakukan \"DEMI KEADILAN BERDASARKAN KETUHANAN YANG MAHA ESA\"; 2) Peradilan negara menerapkan dan menegakkan hukum dan keadilan berdasarkan Pancasila; 3) Semua peradilan di seluruh wilayah negara RI adalah peradilan negara yang diatur undang-undang; 4) Peradilan dilakukan dengan sederhana, cepat, dan biaya ringan; 5) Hakim wajib menjaga kemandirian peradilan; 6) Segala campur tangan pihak luar dilarang; 7) Pelanggaran terhadap larangan campur tangan dipidana; 8) Pengadilan mengadili menurut hukum dengan tidak membeda-bedakan orang; 9) Pengadilan membantu pencari keadilan mengatasi hambatan; 10) Hakim wajib menggali nilai-nilai hukum dan rasa keadilan dalam masyarakat; 11) Hakim harus berintegritas, jujur, adil, profesional; 12) Wajib menaati Kode Etik; 13) Pengadilan dilarang menolak memeriksa perkara dengan dalih hukum tidak ada/kurang jelas."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Asas-Asas Umum Pemerintahan yang Baik (AUPB)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 30 Tahun 2014",
+        "response": "Asas-asas Umum Pemerintahan yang Baik (AUPB) adalah prinsip yang digunakan sebagai acuan penggunaan Wewenang bagi Pejabat Pemerintahan dalam mengeluarkan Keputusan dan/atau Tindakan dalam penyelenggaraan pemerintahan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Badan atau Pejabat Tata Usaha Negara.",
+        "context": "Glosarium Hukum / UU Nomor 51 Tahun 2009",
+        "response": "Badan atau Pejabat Tata Usaha Negara adalah badan atau pejabat yang melaksanakan urusan pemerintahan berdasarkan peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Badan Bank Tanah?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 18 Tahun 2021",
+        "response": "Badan Bank Tanah adalah badan khusus (sui generis) yang merupakan badan hukum Indonesia yang dibentuk oleh Pemerintah Pusat yang diberi kewenangan khusus untuk mengelola Tanah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Badan Peradilan.",
+        "context": "Glosarium Hukum / UU Nomor 18 Tahun 2011",
+        "response": "Badan Peradilan adalah penyelenggara peradilan di bawah Mahkamah Agung dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, dan lingkungan peradilan tata usaha negara, serta pengadilan khusus yang berada dalam lingkungan peradilan tersebut."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Badan Publik.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 14 Tahun 2008",
+        "response": "Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, atau organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, sumbangan masyarakat, dan/atau luar negeri."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Badan Usaha.",
+        "context": "Glosarium Hukum / UU Cipta Kerja",
+        "response": "Badan Usaha adalah perusahan berbentuk badan hukum yang menjalankan jenis usaha yang bersifat tetap, terus menerus dan didirikan sesuai dengan peraturan perundang-undangan yang berlaku serta bekerja dan berkedudukan dalam wilayah Negara Kesatuan Republik Indonesia."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Bantuan Hukum?",
+        "context": "Glosarium Hukum / UU 48 Tahun 2009",
+        "response": "Bantuan hukum adalah pemberian jasa hukum (secara cuma-cuma) yang meliputi pemberian konsultasi hukum, menjalankan kuasa, mewakili, mendampingi, membela, melakukan tindakan hukum lain untuk kepentingan pencari keadilan (yang tidak mampu)."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Cessie.",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Cessie adalah perbuatan hukum mengalihkan piutang oleh kreditor pemegang Hak Tanggungan kepada pihak lain."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Debitor.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 2004",
+        "response": "Debitor adalah orang yang mempunyai utang karena perjanjian atau undang-undang yang pelunasannya dapat ditagih di muka pengadilan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Debitor Pailit.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 2004",
+        "response": "Debitor pailit adalah debitor yang sudah dinyatakan pailit dengan putusan Pengadilan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Diskresi dalam hukum administrasi pemerintahan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 30 Tahun 2014",
+        "response": "Diskresi adalah Keputusan dan/atau Tindakan yang ditetapkan dan/atau dilakukan oleh Pejabat Pemerintahan untuk mengatasi persoalan konkret yang dihadapi dalam penyelenggaraan pemerintahan dalam hal peraturan perundang-undangan yang memberikan pilihan, tidak mengatur, tidak lengkap atau tidak jelas, dan/atau adanya stagnasi pemerintahan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Diversi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Diversi adalah pengalihan penyelesaian perkara Anak dari proses peradilan pidana ke proses di luar peradilan pidana."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Dokumen.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 10 Tahun 2020",
+        "response": "Dokumen adalah sesuatu yang ditulis atau tulisan, dalam bentuk tulisan tangan, cetakan, atau elektronik, yang dapat dipakai sebagai alat bukti atau keterangan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Dokumen Elektronik.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2008",
+        "response": "Dokumen Elektronik adalah setiap Informasi Elektronik yang dibuat, diteruskan, dikirimkan, diterima, atau disimpan dalam bentuk analog, digital, elektromagnetik, optikal, atau sejenisnya, yang dapat dilihat, ditampilkan, dan/atau didengar melalui Komputer atau Sistem Elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto atau sejenisnya, huruf, tanda, angka, Kode Akses, simbol atau perforasi yang memiliki makna atau arti atau dapat dipahami oleh orang yang mampu memahaminya."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Ekonomi Syariah.",
+        "context": "Glosarium Hukum / Perma Nomor 14 Tahun 2016",
+        "response": "Ekonomi Syariah adalah usaha atau kegiatan yang dilakukan oleh orang perorang, kelompok orang, badan usaha yang berbadan hukum atau tidak berbadan hukum dalam rangka memenuhi kebutuhan yang bersifat komersial dan tidak komersial menurut prinsip syariah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Eksploitasi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 21 Tahun 2007",
+        "response": "Eksploitasi adalah tindakan dengan atau tanpa persetujuan korban yang meliputi tetapi tidak terbatas pada pelacuran, kerja atau pelayanan paksa, perbudakan atau praktik serupa perbudakan, penindasan, pemerasan, pemanfaatan fisik, seksual, organ reproduksi, atau secara melawan hukum memindahkan atau mentransplantasi organ dan/atau jaringan tubuh atau memanfaatkan tenaga atau kemampuan seseorang oleh pihak lain untuk mendapatkan keuntungan baik materiil maupun immateriil."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Eksploitasi Seksual.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 21 Tahun 2007",
+        "response": "Eksploitasi Seksual adalah segala bentuk pemanfaatan organ tubuh seksual atau organ tubuh lain dari korban untuk mendapatkan keuntungan, termasuk tetapi tidak terbatas pada semua kegiatan pelacuran dan percabulan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Fidusia?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 42 Tahun 1999",
+        "response": "Fidusia adalah pengalihan hak kepemilikan suatu benda atas dasar kepercayaan dengan ketentuan bahwa benda yang hak kepemilikannya dialihkan tersebut tetap dalam penguasaan pemilik benda."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Gratifikasi?",
+        "context": "Glosarium Hukum / Undang-Undang No 20 Tahun 2001",
+        "response": "Gratifikasi adalah pemberian dalam arti luas, yakni meliputi pemberian uang, barang, rabat (discount), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, perjalanan wisata, pengobatan cuma-cuma, dan fasilitas lainnya. Gratifikasi tersebut baik yang diterima di dalam negeri maupun di luar negeri dan yang dilakukan dengan menggunakan sarana elektronik atau tanpa sarana elektronik."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak atas Indikasi Geografis.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 20 Tahun 2016",
+        "response": "Hak atas Indikasi Geografis adalah hak eksklusif yang diberikan oleh negara kepada pemegang hak indikasi Geografis yang terdaftar, selama reputasi, kualitas, dan karakteristik yang menjadi dasar diberikannya perlindungan atas Indikasi Geografis tersebut masih ada."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Cipta.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 28 Tahun 2014",
+        "response": "Hak Cipta adalah hak eksklusif pencipta yang timbul secara otomatis berdasarkan prinsip deklaratif setelah suatu ciptaan diwujudkan dalam bentuk nyata tanpa mengurangi pembatasan sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Desain Industri.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 31 Tahun 2000",
+        "response": "Hak Desain Industri adalah hak ekslusif yang di berikan oleh negara Republik Indonesia kepada Pendesaian atas hasil kreasinya untuk selama waktu tertentu melaksanakan sendiri, atau memberikan persetujuannya kepada pihak lain untuk melaksanakan hal tersebut."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Guna Bangunan.",
+        "context": "Glosarium Hukum / Undang-Undang No. 5 Tahun 1960",
+        "response": "Hak guna bangunan adalah hak untuk mendirikan dan mempunyai bangunan-bangunan atas tanah yang bukan miliknya sendiri, dengan jangka waktu tertentu."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Guna Usaha.",
+        "context": "Glosarium Hukum / Undang-Undang No. 5 Tahun 1960",
+        "response": "Hak guna usaha adalah hak untuk mengusahakan tanah yang dikuasai langsung oleh Negara, dalam jangka waktu tertentu, guna perusahaan pertanian, perikanan atau peternakan."
+    },
+    {
+        "instruction": "Jelaskan mengenai Hak Ingkar terhadap Hakim yang Mengadili Perkara.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hak ingkar adalah hak seseorang yang diadili untuk mengajukan keberatan yang disertai dengan alasan terhadap seorang hakim yang mengadili perkaranya. Seorang hakim, panitera, atau penuntut umum wajib mengundurkan diri apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, hubungan suami/istri, atau mempunyai kepentingan langsung/tidak langsung dengan perkara yang sedang diperiksa. Jika terjadi pelanggaran, putusan dinyatakan tidak sah dan diperiksa kembali dengan susunan majelis yang berbeda."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Milik.",
+        "context": "Glosarium Hukum / Undang-Undang No. 5 Tahun 1960",
+        "response": "Hak milik adalah hak turun-temurun, terkuat dan terpenuh yang dapat dipunyai orang atas tanah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Pakai.",
+        "context": "Glosarium Hukum / Undang-Undang No. 5 Tahun 1960",
+        "response": "Hak pakai adalah hak untuk menggunakan dan/atau memungut hasil dari tanah yang dikuasai langsung oleh Negara atau tanah milik orang lain, yang memberi wewenang dan kewajiban yang ditentukan dalam keputusan pemberiannya oleh pejabat yang berwenang memberikannya atau dalam perjanjian dengan pemilik tanahnya, yang bukan perjanjian sewa-menyewa atau perjanjian pengolahan tanah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Hak Tanggungan.",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Hak Tanggungan adalah hak jaminan yang dibebankan pada hak atas tanah sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria, berikut atau tidak berikut benda-benda lain yang merupakan satu kesatuan dengan tanah itu, untuk pelunasan utang tertentu, yang memberikan kedudukan yang diutamakan kepada kreditor tertentu terhadap kreditor-kreditor lain."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Hak Terkait dalam hukum hak cipta?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 28 Tahun 2014",
+        "response": "Hak Terkait adalah hak yang berkaitan dengan Hak Cipta yang merupakan hak eksklusif bagi pelaku pertunjukan, produser fonogram, atau lembaga Penyiaran."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Hakim.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim adalah hakim pada Mahkamah Agung dan hakim pada badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, lingkungan peradilan tata usatra negara, dan hakim pada pengadilan khusus yang berada dalam lingkungan pengadilan tersebut."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Hakim ad hoc?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim ad hoc adalah hakim yang bersifat sementara yang memiliki keahlian dan pengalaman di bidang tertentu untuk memeriksa, mengadili, dan memutus suatu perkara yang pengangkatannya diatur dalam undang-undang."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Hakim Agung?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim Agung adalah hakim pada Mahkamah Agung."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Hakim Karier?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim karier adalah hakim yang berstatus aktif sebagai hakim pada badan peradilan yang berada di bawah Mahkamah Agung."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Hakim Konstitusi?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim Konstitusi adalah hakim pada Mahkamah Konstitusi."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Hakim Nonkarier?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim nonkarier adalah hakim yang berasal dari luar lingkungan badan peradilan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Honorarium.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 18 Tahun 2003",
+        "response": "Honorarium adalah imbalan atas jasa hukum yang diterima oleh Advokat berdasarkan kesepakatan dengan Klien."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Hubungan Industrial.",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Hubungan industrial adalah suatu sistem hubungan yang terbentuk antara para pelaku dalam proses produksi barang dan/atau jasa yang terdiri dari unsur pengusaha, pekerja/buruh, dan pemerintah yang didasarkan pada nilai nilai Pancasila dan Undang Undang Dasar Negara Republik Indonesia Tahun 1945."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Hudud dalam Qanun Aceh?",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Hudud adalah jenis ‘Uqubat yang bentuk dan besarannya telah ditentukan di dalam Qanun secara tegas."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Hukum Jinayat.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Hukum Jinayat adalah hukum yang mengatur tentang Jarimah dan ‘Uqubat."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Ikhtilath.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Ikhtilath adalah perbuatan bermesraan seperti bercumbu, bersentuh-sentuhan, berpelukan dan berciuman antara laki - laki dan perempuan yang bukan suami istri dengan kerelaan kedua belah pihak, baik pada tempat tertutup atau terbuka."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Imbal Jasa Kafalah (IJK)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Imbal Jasa Kafalah, yang selanjutnya disingkat IJK, adalah sejumlah uang yang diterima oleh Perusahaan Penjaminan Syariah dan UUS dari Terjamin dalam rangka kegiatan Penjaminan Syariah."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Imbal Jasa Kafalah Ulang (IJKU)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Imbal Jasa Kafalah Ulang, yang selanjutnya disingkat IJKU, adalah sejumlah uang yang diterima oleh Perusahaan Penjaminan Ulang Syariah dari Perusahaan Penjaminan Syariah dan UUS dalam rangka kegiatan Penjaminan Ulang Syariah."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Imbal Jasa Penjamin (IJP)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Imbal Jasa Penjaminan, yang selanjutnya disingkat IJP, adalah sejumlah uang yang diterima oleh Perusahaan Penjaminan dari Terjamin dalam rangka kegiatan Penjaminan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Imbal Jasa Penjamin Ulang (IJPU)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Imbal Jasa Penjaminan Ulang, yang selanjutnya disingkat IJPU, adalah sejumlah uang yang diterima oleh Perusahaan Penjaminan Ulang dari Perusahaan Penjaminan dalam rangka kegiatan Penjaminan Ulang."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Jabatan Karier.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Jabatan Karier adalah jabatan struktural dan fungsional yang hanya diduduki Pegawai Negeri Sipil setelah memenuhi syarat yang ditentukan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Jabatan Negeri.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Jabatan Negeri adalah jabatan dalam bidang eksekutif yang ditetapkan berdasarkan peraturan perundang-undangan, termasuk di dalamnya jabatan dalam kesekretariatan lembaga tertinggi atau tinggi negara dan kepaniteraan pengadilan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Jabatan Organik.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Jabatan organik adalah jabatan negeri yang menjadi tugas pokok pada suatu satuan organisasi pemerintah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Jaksa.",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Jaksa adalah pejabat yang diberi wewenang oleh undang-undang untuk bertindak sebagai penuntut umum serta melaksanakan putusan pengadilan yang telah memperoleh kekuatan hukum tetap."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Jaminan Fidusia.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 42 Tahun 1999",
+        "response": "Hak jaminan atas benda bergerak baik yang berwujud maupun yang tidak berwujud dan benda tidak bergerak khususnya bangunan yang tidak dapat dibebani hak tanggungan sebagaimana dimaksud dalam Undang-undang Nomor 4 Tahun 1996 tentang Hak Tanggungan yang tetap berada dalam penguasaan Pemberi Fidusia, sebagai agunan bagi pelunasan utang tertentu, yang memberikan kedudukan yang diutamakan kepada Penerima Fidusia terhadap kreditor lainnya."
+    },
+    {
+        "instruction": "Jelaskan ruang lingkup Jangkauan Keberlakuan Administrasi dan Persidangan Perkara Kasasi dan Peninjauan Kembali secara Elektronik di Mahkamah Agung.",
+        "context": "Glosarium Hukum / Perma Nomor 6 Tahun 2022",
+        "response": "Pengaturan administrasi dan persidangan perkara kasasi dan peninjauan kembali secara elektronik di Mahkamah Agung berlaku untuk: a) kasasi atau peninjauan kembali perkara perdata umum, perdata khusus, perdata agama, tata usaha negara dan banding arbitrase; b) kasasi atau peninjauan kembali perkara pidana umum, pidana khusus, jinayat, dan pidana militer; c) kasasi demi kepentingan hukum untuk perkara pidana, jinayat, dan pidana militer; d) peninjauan kembali atas putusan pengadilan pajak."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Jarimah.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Jarimah adalah perbuatan yang dilarang oleh Syariat Islam yang dalam Qanun ini diancam dengan ‘Uqubat Hudud dan/atau Ta’zir."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Justice Collaborator (Saksi Pelaku)?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 31 Tahun 2014",
+        "response": "Justice Collaborator (Saksi Pelaku) adalah tersangka, terdakwa, atau terpidana yang bekerja sama dengan penegak hukum untuk mengungkap suatu tindak pidana dalam kasus yang sama."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Keadilan Restoratif dalam sistem peradilan pidana anak?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Keadilan Restoratif adalah penyelesaian perkara tindak pidana dengan melibatkan pelaku, korban, keluarga pelaku/korban, dan pihak lain yang terkait untuk bersama-sama mencari penyelesaian yang adil dengan menekankan pemulihan kembali pada keadaan semula, dan bukan pembalasan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Kekayaan Intelektual Komunal (KIK).",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 56 Tahun 2022",
+        "response": "Kekayaan Intelektual Komunal (KIK) adalah kekayaan intelektual yang kepemilikannya bersifat komunal dan memiliki nilai ekonomis dengan tetap menjunjung tinggi nilai moral, sosial, dan budaya bangsa."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Kekuasaan Kehakiman.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Kekuasaan Kehakiman adalah kekuasaan negara yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, demi terselenggaranya Negara Hukum Republik Indonesia."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Kepailitan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 2004",
+        "response": "Kepailitan adalah sita umum atas semua kekayaan Debitor Pailit yang pengurusan dan pemberesannya dilakukan oleh Kurator di bawah pengawasan Hakim Pengawas sebagaimana diatur dalam Undang-Undang ini."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Keputusan Tata Usaha Negara.",
+        "context": "Glosarium Hukum / UU Nomor 51 Tahun 2009",
+        "response": "Keputusan Tata Usaha Negara adalah suatu penetapan tertulis yang dikeluarkan oleh badan atau pejabat tata usaha negara yang berisi tindakan hukum tata usaha negara yang berdasarkan peraturan perundangundangan yang berlaku, yang bersifat konkret, individual, dan final, yang menimbulkan akibat hukum bagi seseorang atau badan hukum perdata."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Keteragan Saksi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 1981",
+        "response": "Keteragan saksi adalah salah satu alat bukti dalam perkara pidana yang berupa keterangan dari saksi mengenai suatu peristiwa pidana yang ia dengar sendiri, ia lihat sendiri dan ia alami sendiri dengan menyebut alasan dari pengetahuannya itu."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Keterangan Ahli dalam hukum acara pidana?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 1981",
+        "response": "Keterangan ahli adalah keterangan yang diberikan oleh seorang yang memiliki keahlian khusus tentang hal yang diperlukan untuk membuat terang suatu perkara pidana guna kepentingan pemeriksaan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Khalwat.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Khalwat adalah perbuatan berada pada tempat tertutup atau tersembunyi antara 2 (dua) orang yang berlainan jenis kelamin yang bukan Mahram dan tanpa ikatan perkawinan dengan kerelaan kedua belah pihak yang mengarah pada perbuatan Zina."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Khamar.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Khamar adalah minuman yang memabukkan dan/atau mengandung alkohol dengan kadar 2 % (dua persen) atau lebih."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Kohabitasi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2023",
+        "response": "Kohabitasi adalah hidup bersama sebagai suami istri di luar ikatan perkawinan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Kompensasi dalam peradilan tata usaha negara?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 43 Tahun 1991",
+        "response": "Kompensasi adalah pembayaran sejumlah uang kepada orang atas beban Badan Tata Usaha Negara oleh karena putusan Pengadilan Tata Usaha Negara di bidang kepegawaian tidak dapat atau tidak sempurna dilaksanakan oleh Badan Tata Usaha Negara."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Konsesi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 30 Tahun 2014",
+        "response": "Konsesi adalah Keputusan Pejabat Pemerintahan yang berwenang sebagai wujud persetujuan dari kesepakatan Badan dan/atau Pejabat Pemerintahan dengan selain Badan dan/atau Pejabat Pemerintahan dalam pengelolaan fasilitas umum dan/atau sumber daya alam dan pengelolaan lainnya sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Kontrak Elektronik?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2008",
+        "response": "Kontrak Elektronik adalah perjanjian para pihak yang dibuat melalui Sistem Elektronik."
+    },
+    {
+        "instruction": "Jelaskan definisi dari tindak pidana Korupsi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 31 Tahun 1999",
+        "response": "Korupsi adalah tindakan melawan hukum dengan maksud memperkaya diri sendiri, orang lain, atau suatu korporasi yang berakibat merugikan negara atau perekonomian negara."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Kreditor.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 2004",
+        "response": "Kreditor adalah orang yang mempunyai piutang karena perjanjian atau Undang-Undang yang dapat ditagih di muka pengadilan. Dalam konteks kepailitan, kreditor mencakup kreditor konkuren, separatis, maupun preferen."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Kurator dalam kepailitan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 2004",
+        "response": "Kurator adalah Balai Harta Peninggalan atau orang perseorangan yang diangkat oleh Pengadilan untuk mengurus dan membereskan harta Debitor Pailit di bawah pengawasan Hakim Pengawas sesuai dengan Undang-Undang ini."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Legalisasi Apostille?",
+        "context": "Glosarium Hukum / Hukum Internasional",
+        "response": "Legalisasi apostille adalah tindakan untuk mengesahkan tanda tangan Pejabat, pengesahan cap, dan/atau segel resmi dalam dokumen yang dimohonkan berdasarkan verifikasi."
+    },
+    {
+        "instruction": "Apa fungsi dari Lembaga Kerja Sama Bipartit?",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Lembaga kerja sama bipartit adalah forum komunikasi dan konsultasi mengenai hal-hal yang berkaitan dengan hubungan industrial di satu perusahaan yang anggotanya terdiri dari pengusaha dan serikat pekerja/serikat buruh yang sudah tercatat instansi yang bertanggung jawab di bidang ketenagakerjaan atau unsur pekerja/buruh."
+    },
+    {
+        "instruction": "Apa fungsi dari Lembaga Kerja Sama Tripartit?",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Lembaga kerja sama tripartit adalah forum komunikasi, konsultasi dan musyawarah tentang masalah ketenagakerjaan yang anggotanya terdiri dari unsur organisasi pengusaha, serikat pekerja/serikat buruh, dan pemerintah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Lembaga Penjamin.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Lembaga Penjamin adalah Perusahaan Penjaminan, Perusahaan Penjaminan Syariah, Perusahaan Penjaminan Ulang, dan Perusahaan Penjaminan Ulang Syariah yang menjalankan kegiatan penjaminan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Lembaga Penyelenggaraan Kesejahteraan Sosial (LPKS)?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 65 Tahun 2015",
+        "response": "Lembaga Penyelenggaraan Kesejahteraan Sosial (LPKS) adalah lembaga atau tempat pelayanan sosial yang melaksanakan penyelenggaraan kesejahteraan sosial bagi Anak."
+    },
+    {
+        "instruction": "Jelaskan konsep Lex Arbitri dalam arbitrase internasional.",
+        "context": "Glosarium Hukum / Arbitrase",
+        "response": "Lex arbitri adalah hukum yang berlaku untuk arbitrase, mencakup isu internal maupun eksternal yang terkait prosedural suatu proses arbitrase. Berdasarkan New York Convention 1958, lex arbitri dapat diartikan sebagai kompetensi absolut untuk membatalkan suatu putusan arbitrase yang terletak pada pengadilan tempat kedudukan arbitrase (arbitral seat). Artinya, pengadilan negara selain arbitral seat tidak dapat mengadili pembatalan putusan arbitrase."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Liwath.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Liwath adalah perbuatan seorang laki-laki dengan cara memasukkan zakarnya kedalam dubur laki-laki yang lain dengan kerelaan kedua belah pihak."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Maisir.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Maisir adalah perbuatan yang mengandung unsur taruhan dan/atau unsur untung-untungan yang dilakukan antara 2 (dua) pihak atau lebih, disertai kesepakatan bahwa pihak yang menang akan mendapat bayaran/keuntungan tertentu dari pihak yang kalah baik secara langsung atau tidak langsung."
+    },
+    {
+        "instruction": "Jelaskan definisi dari tindak pidana Makar.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2023",
+        "response": "Makar adalah niat untuk melakukan serangan yang telah diwujudkan dengan persiapan perbuatan tersebut."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Mediasi di pengadilan?",
+        "context": "Glosarium Hukum / Peraturan Mahkamah Agung Nomor 1 Tahun 2016",
+        "response": "Mediasi adalah cara penyelesaian sengketa melalui proses perundingan untuk memperoleh kesepakatan Para Pihak dengan dibantu oleh Mediator."
+    },
+    {
+        "instruction": "Jelaskan larangan Merangkap Jabatan bagi seorang Hakim.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Hakim dilarang merangkap jabatan sebagai wali, pengampu, pejabat yang berkaitan dengan suatu perkara yang diperiksa olehnya, pengusaha, dan advokat, kecuali Undang-Undang menentukan lain. Rangkap jabatan sebagai pengusaha misalnya menjadi direktur perusahaan atau pemegang saham."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Meterai?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 10 Tahun 2020",
+        "response": "Meterai adalah label atau carik dalam bentuk tempel, elektronik, atau bentuk lainnya yang memiliki ciri dan mengandung unsur pengaman yang dikeluarkan oleh Pemerintah Republik Indonesia, yang digunakan untuk membayar pajak atas Dokumen yang dibuat sebagai alat untuk menerangkan kejadian perdata atau sebagai alat bukti di pengadilan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Mogok Kerja.",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Mogok kerja adalah tindakan pekerja/buruh yang direncanakan dan dilaksanakan secara bersama-sama dan/atau oleh serikat pekerja/serikat buruh untuk menghentikan atau memperlambat pekerjaan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Naskah Akademik dalam pembentukan peraturan perundang-undangan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Naskah Akademik adalah naskah hasil penelitian atau pengkajian hukum dan hasil penelitian lainnya terhadap suatu masalah tertentu yang dapat dipertanggungjawabkan secara ilmiah mengenai pengaturan masalah tersebut dalam suatu Rancangan Undang-Undang, Rancangan Peraturan Daerah Provinsi, atau Rancangan Peraturan Daerah Kabupaten/Kota sebagai solusi terhadap permasalahan dan kebutuhan hukum masyarakat."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Nomor Induk Berusaha (NIB).",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 40 Tahun 2021",
+        "response": "Nomor Induk Berusaha yang selanjutnya disingkat NIB adalah bukti registrasi/pendaftaran Badan Usaha dan/atau Pelaku Usaha untuk melakukan kegiatan usaha dan sebagai identitas bagi Badan Usaha dan/atau Pelaku Usaha dalam pelaksanaan kegiatan usahanya."
+    },
+    {
+        "instruction": "Jelaskan tentang Oditurat di lingkungan militer.",
+        "context": "Glosarium Hukum / Undang-Undang 31 Tahun 1997",
+        "response": "Oditurat Militer, Oditurat Militer Tinggi, Oditurat Jenderal Angkatan Bersenjata Republik Indonesia, dan Oditurat Militer Pertempuran yang selanjutnya disebut Oditurat adalah badan di lingkungan Angkatan Bersenjata Republik Indonesia yang melakukan kekuasaan pemerintahan negara di bidang penuntutan dan penyidikan berdasarkan pelimpahan dari Panglima Angkatan Bersenjata Republik Indonesia."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pactum de compromittendo?",
+        "context": "Glosarium Hukum / Arbitrase",
+        "response": "Pactum de compromittendo adalah perjanjian arbitrase yang dibuat sebelum timbulnya sengketa, biasanya dalam bentuk klausula arbitrase yang tercantum dalam perjanjian pokok. Perjanjian ini mengatur bahwa para pihak sepakat untuk menyelesaikan sengketa yang mungkin timbul di masa depan melalui arbitrase, bukan melalui pengadilan. Perjanjian ini harus dibuat secara tertulis dan bersifat mengikat bagi para pihak."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Partai Politik.",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2008",
+        "response": "Partai Politik adalah organisasi yang bersifat nasional dan dibentuk oleh sekelompok warga negara Indonesia secara sukarela atas dasar kesamaan kehendak dan cita-cita untuk memperjuangkan dan membela kepentingan politik anggota, masyarakat, bangsa dan negara, serta memelihara keutuhan Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pasar Valuta Asing?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 4 Tahun 2023",
+        "response": "Pasar Valuta Asing adalah bagian dari Sistem Keuangan yang berkaitan dengan kegiatan transaksi yang melibatkan pertukaran mata uang dari 2 (dua) negara yang berbeda beserta derivatifnya, tetapi tidak termasuk penukaran banknotes yang diselenggarakan oleh kegiatan usaha penukaran valuta asing."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Paten.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 65 Tahun 2024",
+        "response": "Paten adalah hak eksklusif yang diberikan oleh negara kepada inventor atas invensinya di bidang teknologi untuk jangka waktu tertentu melaksanakan sendiri invensi tersebut atau memberikan persetujuan kepada pihak lain untuk melaksanakannya."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Paten menurut pandangan lain?",
+        "context": "Glosarium Hukum / Undang-Undang Paten",
+        "response": "Paten adalah hak eksklusif yang diberikan oleh negara kepada inventor atas invensinya di bidang teknologi untuk jangka waktu tertentu melaksanakan sendiri invensi tersebut atau memberikan persetujuan kepada pihak lain untuk melaksanakannya. Invensi adalah ide inventor yang dituangkan ke dalam suatu kegiatan pemecahan masalah yang spesifik di bidang teknologi."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pejabat Negara?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Pejabat Negara adalah pimpinan dan anggota lembaga tertinggi/tinggi negara sebagaimana dimaksud dalam Undang-undang Dasar 1945 dan Pejabat Negara lainnya yang ditentukan oleh Undang-undang."
+    },
+    {
+        "instruction": "Apa tugas dari Pejabat Pembuat Akta Tanah (PPAT)?",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Pejabat Pembuat Akta Tanah (PPAT) adalah pejabat umum yang diberi wewenang untuk membuat akta pemindahan hak atas tanah, akta pembebanan hak atas tanah, dan akta pemberian kuasa membebankan Hak Tanggungan menurut peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Pejabat Publik.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 14 Tahun 2008",
+        "response": "Pejabat Publik adalah orang yang ditunjuk dan diberi tugas untuk menduduki posisi atau jabatan tertentu pada badan publik."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pejabat Tata Usaha Negara?",
+        "context": "Glosarium Hukum / UU Nomor 51 Tahun 2009",
+        "response": "Pejabat Tata Usaha Negara adalah badan atau pejabat yang melaksanakan urusan pemerintahan berdasarkan peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pejabat yang Berwajib?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Pejabat yang berwajib adalah pejabat yang karena jabatan atau tugasnya berwenang melakukan tindakan hukum berdasarkan peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pejabat yang Berwenang?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 43 Tahun 1999",
+        "response": "Pejabat yang berwenang adalah pejabat yang mempunyai kewenangan mengangkat, memindahkan dan memberhentikan Pegawai Negeri berdasarkan peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Pekerja/Buruh.",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Pekerja/Buruh adalah setiap orang yang bekerja dengan menerima upah atau imbalan dalam bentuk lain."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pelecehan Seksual Secara Nonfisik?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 12 Tahun 2022",
+        "response": "Pelecehan seksual secara nonfisik adalah pernyataan, gerak tubuh, atau aktivitas yang tidak patut dan mengarah kepada seksualitas dengan tujuan merendahkan atau mempermalukan."
+    },
+    {
+        "instruction": "Siapakah Pemberi Hak Tanggungan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Pemberi Hak Tanggungan adalah orang perseorangan atau badan hukum yang mempunyai kewenangan untuk melakukan perbuatan hukum terhadap obyek Hak Tanggungan yang bersangkutan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Pemberi Kerja.",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Pemberi kerja adalah orang perseorangan, pengusaha, badan hukum, atau badan-badan lainnya yang mempekerjakan tenaga kerja dengan membayar upah atau imbalan dalam bentuk lain."
+    },
+    {
+        "instruction": "Siapakah Pemegang Hak Tanggungan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Pemegang Hak Tanggungan adalah orang perseorangan atau badan hukum yang berkedudukan sebagai pihak yang berpiutang."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pemerintah Pusat?",
+        "context": "Glosarium Hukum / UUD 1945",
+        "response": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Pemutusan Hubungan Kerja (PHK).",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Pemutusan hubungan kerja adalah pengakhiran hubungan kerja karena suatu hal tertentu yang mengakibatkan berakhirnya hak dan kewajiban antara pekerja/buruh dan pengusaha."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penahanan dalam hukum acara pidana?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penahanan adalah penempatan tersangka atau terdakwa di tempat tertentu oleh penyidik, penuntut umum, atau hakim dengan penetapannya, dalam hal dan menurut cara yang diatur dalam undang-undang."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penangkapan dalam hukum acara pidana?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penangkapan adalah tindakan penyidik berupa pengekangan sementara waktu kebebasan tersangka atau terdakwa apabila terdapat cukup bukti guna kepentingan penyidikan, penuntutan, dan/atau peradilan."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Pencari Keadilan Yang Tidak Mampu?",
+        "context": "Glosarium Hukum / Undang-Undang No 48 Tahun 2009",
+        "response": "Pencari Keadilan Yang Tidak Mampu adalah orang perseorangan atau sekelompok orang yang secara ekonomis tidak mampu yang memerlukan jasa hukum untuk menangani dan menyelesaikan masalah hukum."
+    },
+    {
+        "instruction": "Jelaskan secara komprehensif apa itu Pencucian Uang.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 2010",
+        "response": "Pencucian uang adalah upaya menyembunyikan atau menyamarkan asal usul harta kekayaan hasil tindak pidana agar tampak seolah-olah berasal dari kegiatan yang sah. Menurut UU No. 8 Tahun 2010, pencucian uang melibatkan perbuatan menempatkan, mentransfer, atau mengubah bentuk harta kekayaan yang diketahui atau patut diduga merupakan hasil tindak pidana. Prosesnya terdiri dari tiga tahap: Placement (menempatkan uang kotor ke sistem keuangan), Layering (memindahkan uang melalui berbagai transaksi untuk mengaburkan asal-usul), dan Integrasi (menggunakan uang yang sudah dicuci untuk kegiatan legal)."
+    },
+    {
+        "instruction": "Apa fungsi dari Pengadilan Hubungan Industrial?",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Pengadilan Hubungan Industrial adalah pengadilan khusus yang dibentuk di lingkungan pengadilan negeri yang berwenang memeriksa, mengadili dan memberi putusan terhadap perselisihan hubungan industrial."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pengadilan Khusus?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 48 Tahun 2009",
+        "response": "Pengadilan Khusus adalah pengadilan yang mempunyai kewenangan untuk memeriksa, mengadili dan memutus perkara tertentu yang hanya dapat dibentuk dalam salah satu lingkungan badan peradilan yang berada di bawah Mahkamah Agung yang diatur dalam undang-undang, seperti pengadilan anak, niaga, HAM, tipikor, dan hubungan industrial."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pengaduan dalam hukum pidana?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 1981",
+        "response": "Pengaduan adalah pemberitahuan disertai permintaan oleh pihak yang berkepentingan kepada pejabat yang berwenang untuk menindak menurut hukum seorang yang telah melakukan tindak pidana aduan yang merugikan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Pengawasan Perilaku Pasar (Market Conduct).",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 4 Tahun 2023",
+        "response": "Pengawasan Perilaku Pasar (Market Conduct) adalah pengawasan terhadap perilaku Pelaku Usaha Sektor Keuangan (PUSK) dalam mendesain, menyediakan informasi, menawarkan, menyusun perjanjian, memberikan pelayanan, serta penanganan pengaduan dalam upaya mewujudkan Perlindungan Konsumen."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Pengundangan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Pengundangan adalah penempatan Peraturan Perundang-undangan dalam Lembaran Negara Republik Indonesia, Tambahan Lembaran Negara Republik Indonesia, Berita Negara Republik Indonesia, Tambahan Berita Negara Republik Indonesia, Lembaran Daerah, Tambahan Lembaran Daerah, atau Berita Daerah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Penjaminan.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Penjaminan adalah kegiatan pemberian jaminan oleh Penjamin atas pemenuhan kewajiban finansial Terjamin kepada Penerima Jaminan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Penjaminan Syariah.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Penjaminan Syariah adalah kegiatan pemberian jaminan oleh Penjamin atas pemenuhan kewajiban finansial Terjamin kepada Penerima Jaminan berdasarkan Prinsip Syariah."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Penuntut Umum?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penuntut Umum adalah jaksa yang diberi wewenang oleh undang-undang untuk melakukan penuntutan dan melaksanakan penetapan hakim."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penuntutan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penuntutan adalah tindakan penuntut umum untuk melimpahkan perkara pidana ke pengadilan negeri yang berwenang dalam hal dan menurut cara yang diatur dalam undang-undang dengan permintaan supaya diperiksa dan diputus oleh hakim di sidang pengadilan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penutupan Perusahaan (Lock Out)?",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Penutupan perusahaan (lock out) adalah tindakan pengusaha untuk menolak pekerja/buruh seluruhnya atau sebagian untuk menjalankan pekerjaan."
+    },
+    {
+        "instruction": "Siapa sajakah Penyelenggara Kekusaan Kehakiman di Indonesia?",
+        "context": "Glosarium Hukum / UUD 1945",
+        "response": "Kekuasaan Kehakiman dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, lingkungan peradilan tata usaha negara, dan oleh sebuah Mahkamah Konstitusi."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Penyelidik?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penyelidik adalah Pejabat Polisi Negara Republik Indonesia yang diberi wewenang oleh undang-undang untuk melakukan penyelidikan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penyelidikan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penyelidikan adalah serangkaian tindakan penyelidik untuk mencari dan menemukan suatu peristiwa yang diduga sebagai tindak pidana guna menentukan dapat atau tidaknya dilakukan penyidikan menurut cara yang diatur dalam undang-undang."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Penyidik?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Penyidik adalah pejabat polisi negara Republik Indonesia atau pejabat pegawai negeri sipil tertentu yang diberi wewenang khusus oleh undang-undang untuk melakukan penyidikan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Penyidikan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 1981",
+        "response": "Penyidikan adalah serangkaian tindakan penyidik dalam hal dan menurut cara yang diatur dalam undang-undang ini untuk mencari serta mengumpulkan bukti yang dengan bukti itu membuat terang tentang tindak pidana yang terjadi dan guna menemukan tersangkanya."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Peraturan Daerah Kabupaten/Kota?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Daerah Kabupaten/Kota adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dengan persetujuan bersama Bupati/Walikota."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Peraturan Daerah Provinsi?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Daerah Provinsi adalah Peraturan Perundang-undangan yang dibentuk oleh Dewan Perwakilan Rakyat Daerah Provinsi dengan persetujuan bersama Gubernur."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Peraturan Pemerintah dalam hierarki peraturan perundang-undangan.",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Pemerintah adalah Peraturan Perundang-undangan yang ditetapkan oleh Presiden untuk menjalankan Undang-Undang sebagaimana mestinya."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Peraturan Pemerintah Pengganti Undang-Undang (Perppu)?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Pemerintah Pengganti Undang-Undang adalah Peraturan Perundang-undangan yang ditetapkan oleh Presiden dalam hal ihwal kegentingan yang memaksa."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Peraturan Perundang-undangan.",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Perundang-undangan adalah peraturan tertulis yang memuat norma hukum yang mengikat secara umum dan dibentuk atau ditetapkan oleh lembaga negara atau pejabat yang berwenang melalui prosedur yang ditetapkan dalam Peraturan Perundang-undangan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Peraturan Perusahaan?",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Peraturan perusahaan adalah peraturan yang dibuat secara tertulis oleh pengusaha yang memuat syarat syarat kerja dan tata tertib perusahaan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Peraturan Presiden.",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Peraturan Presiden adalah Peraturan Perundangundangan yang ditetapkan oleh Presiden untuk menjalankan perintah Peraturan Perundangundangan yang lebih tinggi atau dalam menyelenggarakan kekuasaan pemerintahan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Perdagangan Luar Negeri?",
+        "context": "Glosarium Hukum / UU No. 7 Tahun 2014",
+        "response": "Perdagangan Luar Negeri adalah perdagangan yang mencakup kegiatan ekspor dan/atau impor atas barang dan/atau jasa yang melampaui batas wilayah negara."
+    },
+    {
+        "instruction": "Jelaskan definisi dari tindak pidana Perdagangan Orang.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 21 Tahun 2007",
+        "response": "Perdagangan Orang adalah tindakan perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan seseorang dengan ancaman kekerasan, penggunaan kekerasan, penculikan, penyekapan, pemalsuan, penipuan, penyalahgunaan kekuasaan atau posisi rentan, penjeratan utang atau memberi bayaran atau manfaat, sehingga memperoleh persetujuan dari orang yang memegang kendali atas orang lain tersebut, baik yang dilakukan di dalam negara maupun antar negara, untuk tujuan eksploitasi atau mengakibatkan orang tereksploitasi."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Perjanjian Perdagangan Internasional (PPI)?",
+        "context": "Glosarium Hukum / Peraturan Menteri Perdagangan RI No. 7 Tahun 2021",
+        "response": "Perjanjian Perdagangan Internasional (PPI) merupakan perjanjian dalam bentuk dan nama tertentu, yang diatur dalam hukum internasional yang dibuat secara tertulis serta menimbulkan hak dan kewajiban di bidang hukum publik untuk meningkatkan akses pasar serta dalam rangka melindungi dan mengamankan kepentingan nasional."
+    },
+    {
+        "instruction": "Apa saja yang termasuk dalam Perkara Ekonomi Syariah?",
+        "context": "Glosarium Hukum / Peraturan Mahkamah Agung Nomor 14 Tahun 2016",
+        "response": "Perkara Ekonomi Syariah adalah perkara di bidang ekonomi syariah meliputi bank syariah, lembaga keuangan mikro syariah, asuransi syariah, reasuransi syariah, reksadana syariah, obligasi syariah, surat berharga berjangka syariah, sekuritas syariah, pembiayaan syariah, penggadaian syariah, dana pensiun lembaga keuangan syariah, bisnis syariah, termasuk wakaf, zakat, infaq, dan shadaqah yang bersifat komersial, baik yang bersifat kontensius maupun volunteer."
+    },
+    {
+        "instruction": "Jelaskan definisi Perkawinan menurut Undang-Undang.",
+        "context": "Glosarium Hukum / Undang-Undang No. 1 Tahun 1974",
+        "response": "Perkawinan adalah ikatan lahir batin antara seorang pria dan seorang wanita sebagai suami istri dengan tujuan membentuk keluarga atau rumah tangga yang bahagia dan kekal berdasarkan Ketuhanan Yang Maha Esa."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Persangkaan Palsu?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2023",
+        "response": "Persangkaan Palsu adalah Tindakan seseorang dengan suatu perbuatan menimbulkan persangkaan bahwa orang lain melakukan Tindak Pidana, sedangkan persangkaan tersebut tidak benar."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Perselisihan antar Serikat Pekerja/Serikat Buruh.",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Perselisihan antar serikat pekerja/serikat buruh adalah perselisihan antara serikat pekerja/serikat buruh dengan serikat pekerja/serikat buruh lain hanya dalam satu perusahaan, karena tidak adanya persesuaian paham mengenai keanggotaan, pelaksanaan hak, dan kewajiban keserikatpekerjaan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Perselisihan Hubungan Industrial.",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Perselisihan Hubungan Industrial adalah perbedaan pendapat yang mengakibatkan pertentangan antara pengusaha atau gabungan pengusaha dengan pekerja/buruh atau serikat pekerja/serikat buruh karena adanya perselisihan mengenai hak, perselisihan kepentingan, perselisihan pemutusan hubungan kerja dan perselisihan antar serikat pekerja/serikat buruh dalam satu perusahaan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Perselisihan Kepentingan?",
+        "context": "Glosarium Hukum / UU No. 2 Tahun 2004",
+        "response": "Perselisihan kepentingan adalah perselisihan yang timbul dalam hubungan kerja karena tidak adanya kesesuaian pendapat mengenai pembuatan, dan/atau perubahan syarat-syarat kerja yang ditetapkan dalam perjanjian kerja, atau peraturan perusahaan, atau perjanjian kerja bersama."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Perselisihan Pemutusan Hubungan Kerja (PHK)?",
+        "context": "Glosarium Hukum / UU No. 2 Tahun 2004",
+        "response": "Perselisihan PHK adalah perselisihan yang timbul karena tidak adanya kesesuaian pendapat mengenai pengakhiran hubungan kerja yang dilakukan oleh salah satu pihak."
+    },
+    {
+        "instruction": "Jelaskan tentang Persidangan Kasasi dan/atau Peninjauan Kembali secara Elektronik.",
+        "context": "Glosarium Hukum / Perma Nomor 6 Tahun 2022",
+        "response": "Persidangan Kasasi dan/atau Peninjauan Kembali secara Elektronik adalah serangkaian proses memeriksa dan mengadili perkara kasasi dan peninjauan kembali oleh Mahkamah Agung yang dilaksanakan dengan dukungan teknologi informasi dan komunikasi."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Perundingan Bipartit?",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Perundingan bipartit adalah perundingan antara pekerja/buruh atau serikat pekerja/serikat buruh dengan pengusaha untuk menyelesaikan perselisihan hubungan industrial."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Petugas Pemasyarakatan?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 39 Tahun 2020",
+        "response": "Petugas Pemasyarakatan adalah pegawai negeri sipil yang melaksanakan tugas di bidang pembinaan, pengamanan, dan pembimbingan warga binaan pemasyarakatan."
+    },
+    {
+        "instruction": "Siapa saja yang termasuk dalam Pimpinan Mahkamah Agung?",
+        "context": "Glosarium Hukum / Undang-Undang Mahkamah Agung",
+        "response": "Pimpinan Mahkamah Agung adalah Ketua, Wakil Ketua MA Bidang Yudisial, Ketua Mahkamah Agung Bidang Non Yudisial, dan para Ketua Muda (Ketua Kamar)."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Politik Luar Negeri Indonesia.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 37 Tahun 1999",
+        "response": "Politik Luar Negeri adalah kebijakan, sikap, dan langkah Pemerintah Republik Indonesia yang diambil dalam melakukan hubungan dengan negara lain, organisasi international, dan subyek hukum internasional lainnya dalam rangka menghadapi masalah internasional guna mencapai tujuan nasional."
+    },
+    {
+        "instruction": "Jelaskan konsep Prejudicieel Geschil dalam hukum acara.",
+        "context": "Glosarium Hukum / SEMA Nomor 04 Tahun 1980",
+        "response": "Prejudicieel Geschil adalah masalah (biasanya perdata) yang harus dipecahkan terlebih dahulu sebelum dapat mulai mengadili pokok perkara. Mahkamah Agung membedakan antara question prejudicielles a laction (menyangkut perbuatan pidana tertentu dimana ketentuan perdata harus diputuskan dulu sebelum tuntutan pidana, seperti pasal 284 KUHP) dan question prejudicielles au judgement (permasalahan di pasal 81 KUHP yang memberi kewenangan hakim pidana menangguhkan pemeriksaan menunggu putusan perdata)."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Program Legislasi Daerah (Prolegda)?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Program Legislasi Daerah yang selanjutnya disebut Prolegda adalah instrumen perencanaan program pembentukan Peraturan Daerah Provinsi atau Peraturan Daerah Kabupaten/Kota yang disusun secara terencana, terpadu, dan sistematis."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Program Legislasi Nasional (Prolegnas)?",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Program Legislasi Nasional (Prolegnas) adalah instrumen perencanaan program pembentukan Undang-Undang yang disusun secara terencana, terpadu, dan sistematis."
+    },
+    {
+        "instruction": "Kapan suatu putusan pengadilan dinyatakan sebagai Putusan Berkekuatan Hukum Tetap?",
+        "context": "Glosarium Hukum / UU No 5 Tahun 2020",
+        "response": "Putusan pengadilan yang telah memperoleh kekuatan hukum tetap adalah: 1. putusan pengadilan tingkat pertama yang tidak diajukan banding atau kasasi dalam waktu yang ditentukan; 2. putusan pengadilan tingkat banding yang tidak diajukan kasasi dalam waktu yang ditentukan; atau 3. putusan kasasi."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Qadzaf dalam Qanun Aceh?",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Qadzaf adalah menuduh seseorang melakukan Zina tanpa dapat mengajukan paling kurang 4 (empat) orang saksi."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Rakyat Pencari Keadilan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 8 Tahun 2004",
+        "response": "Rakyat pencari keadilan adalah setiap orang baik warga negara Indonesia maupun orang asing yang mencari keadilan pada pengadilan di Indonesia."
+    },
+    {
+        "instruction": "Jelaskan asas Rebus sic stantibus dalam hukum internasional.",
+        "context": "Glosarium Hukum / Konvensi Wina 1969",
+        "response": "Rebus sic stantibus adalah asas yang menyatakan bahwa suatu perjanjian sah berlaku jika kondisinya masih sama seperti saat perjanjian itu dibuat. Jika terjadi perubahan keadaan yang mendasar, perjanjian tersebut menjadi tidak lagi sah atau dapat diakhiri. Asas ini merupakan pengecualian dari asas pacta sunt servanda."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Rehabilitasi dalam konteks hukum?",
+        "context": "Glosarium Hukum / UU 48 Tahun 2009",
+        "response": "Rehabilitasi adalah pemulihan hak seseorang berdasarkan putusan pengadilan pada kedudukan semula yang menyangkut kehormatan, nama baik, atau hak-hak lain."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Restitusi.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 21 Tahun 2007",
+        "response": "Restitusi adalah pembayaran ganti kerugian yang dibebankan kepada pelaku berdasarkan putusan pengadilan yang berkekuatan hukum tetap atas kerugian materiil dan/atau immateriil yang diderita korban atau ahli warisnya."
+    },
+    {
+        "instruction": "Apa fungsi dari Rumah Penyimpanan Benda Sitaan Negara (RUPBASAN)?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 58 Tahun 2010",
+        "response": "Rumah Penyimpanan Benda Sitaan Negara (RUPBASAN) adalah tempat benda yang disita oleh Negara untuk keperluan proses peradilan."
+    },
+    {
+        "instruction": "Apa fungsi dari Rumah Tahanan Negara (RUTAN)?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 58 Tahun 2010",
+        "response": "Rumah Tahanan Negara (RUTAN) adalah tempat tersangka atau terdakwa ditahan selama proses penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan."
+    },
+    {
+        "instruction": "Jelaskan asas Sederhana dalam peradilan.",
+        "context": "Glosarium Hukum / UU 48 Tahun 2009",
+        "response": "Asas sederhana berarti pemeriksaan dan penyelesaian perkara dilakukan dengan cara yang efesien dan efektif."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Sengketa Kewenangan dalam administrasi pemerintahan?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 30 Tahun 2014",
+        "response": "Sengketa Kewenangan adalah klaim penggunaan Wewenang yang dilakukan oleh 2 (dua) Pejabat Pemerintahan atau lebih yang disebabkan oleh tumpang tindih atau tidak jelasnya Pejabat Pemerintahan yang berwenang menangani suatu urusan pemerintahan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Sengketa Tata Usaha Negara.",
+        "context": "Glosarium Hukum / UU Nomor 51 Tahun 2009",
+        "response": "Sengketa Tata Usaha Negara adalah sengketa yang timbul dalam bidang tata usaha negara antara orang atau badan hukum perdata dengan badan atau pejabat tata usaha negara, baik di pusat maupun di daerah, sebagai akibat dikeluarkannya keputusan tata usaha negara, termasuk sengketa kepegawaian berdasarkan peraturan perundang-undangan yang berlaku."
+    },
+    {
+        "instruction": "Apa fungsi dari Serikat Pekerja/Serikat Buruh?",
+        "context": "Glosarium Hukum / Undang-Undang No. 2 Tahun 2004",
+        "response": "Serikat pekerja/serikat buruh adalah organisasi yang dibentuk dari, oleh, dan untuk pekerja/buruh baik di perusahaan maupun di luar perusahaan, yang bersifat bebas, terbuka, mandiri, demokratis, dan bertanggung jawab guna memperjuangkan, membela serta melindungi hak dan kepentingan pekerja/buruh serta meningkatkan kesejahteraan pekerja/buruh dan keluarganya."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Sertifikat Elektronik?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2008",
+        "response": "Sertifikat Elektronik adalah sertifikat yang bersifat elektronik yang memuat Tanda Tangan Elektronik dan identitas yang menunjukkan status subjek hukum para pihak dalam Transaksi Elektronik yang dikeluarkan oleh Penyelenggara Sertifikasi Elektronik."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Sertifikat Kafalah?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Sertifikat Kafalah adalah bukti persetujuan Penjaminan Syariah dari Perusahaan Penjaminan Syariah dan UUS kepada Penerima Jaminan atas kewajiban finansial Terjamin."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Sertifikat Penjamin?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 1 Tahun 2016",
+        "response": "Sertifikat Penjaminan adalah bukti persetujuan Penjaminan dari Perusahaan Penjaminan kepada Penerima Jaminan atas kewajiban finansial Terjamin."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Sistem Informasi Pengadilan (SIP)?",
+        "context": "Glosarium Hukum / Perma 6 Tahun 2022",
+        "response": "Sistem Informasi Pengadilan (SIP) adalah seluruh sistem informasi yang disediakan oleh Mahkamah Agung untuk memberikan pelayanan terhadap pencari keadilan yang meliputi administrasi, pelayanan perkara, dan persidangan secara elektronik."
+    },
+    {
+        "instruction": "Jelaskan tentang Sistem Peradilan Pidana Anak.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2012",
+        "response": "Sistem Peradilan Pidana Anak adalah keseluruhan proses penyelesaian perkara Anak yang berhadapan dengan hukum, mulai tahap penyelidikan sampai dengan tahap pembimbingan setelah menjalani pidana."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Subrogasi?",
+        "context": "Glosarium Hukum / Undang-Undang No. 4 Tahun 1996",
+        "response": "Subrogasi adalah penggantian kreditor oleh pihak ketiga yang melunasi utang debitor."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Surat Tercatat?",
+        "context": "Glosarium Hukum / Definisi Umum",
+        "response": "Surat Tercatat adalah surat yang dialamatkan kepada penerima dan dapat dibuktikan dengan tanda terima dari penerima dengan menyebutkan tanggal penerimaan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah Tazir dalam Qanun Aceh.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Ta’zir adalah jenis ‘Uqubat yang telah ditentukan dalam qanun yang bentuknya bersifat pilihan dan besarannya dalam batas tertinggi dan/atau terendah."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Tanah Negara?",
+        "context": "Glosarium Hukum / Peraturan Pemerintah Nomor 18 Tahun 2021",
+        "response": "Tanah Negara atau tanah yang dikuasai langsung oleh negara adalah tanah yang tidak dilekati dengan sesuatu hak atas tanah, bukan tanah wakaf, bukan tanah ulayat dan/atau bukan merupakan aset barang milik negara/barang milik daerah. Tanah yang termasuk dalam kualifikasi tanah negara adalah: tanah yang ditetapkan oleh undang-undang atau penetapan pemerintah, tanah reklamasi, tanah timbul, tanah yang berasal dari pelepasan/penyerahan hak, tanah yang berasal dari pelepasan kawasan hutan, tanah terlantar, tanah yang berakhir jangka waktunya serta tidak dimohon perpanjangan dan/atau pembaruan, tanah hak yang jangka waktunya berakhir karena kebijakan pemerintah pusat tidak dapat diperpanjang dan tanah yang semula berstatus sebagai tanah negara."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Tanda Tangan menurut Undang-Undang Bea Meterai.",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 10 Tahun 2020",
+        "response": "Tanda Tangan adalah tanda sebagai lambang nama sebagaimana lazimnya dipergunakan, termasuk paraf, teraan atau cap tanda tangan atau cap paraf, teraan atau cap nama, atau tanda lainnya sebagai pengganti tanda tangan, atau tanda tangan elektronik sebagaimana dimaksud dalam undang-undang di bidang informasi dan transaksi elektronik."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Tanggal Penerimaan dalam hukum Paten.",
+        "context": "Glosarium Hukum / UU Nomor 65 Tahun 2024",
+        "response": "Tanggal Penerimaan adalah tanggal diterimanya Permohonan yang telah memenuhi persyaratan minimum."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Tanggal Sertifikat Paten?",
+        "context": "Glosarium Hukum / UU Nomor 65 Tahun 2024",
+        "response": "Yang dimaksud dengan “tanggal sertifikat Paten” adalah tanggal pemberian Paten."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Tata Usaha Negara.",
+        "context": "Glosarium Hukum / Administrasi Negara",
+        "response": "Tata Usaha Negara adalah administrasi negara yang melaksanakan fungsi untuk menyelenggarakan urusan pemerintahan baik di pusat maupun di daerah."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Teknologi Informasi?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2008",
+        "response": "Teknologi Informasi adalah suatu teknik untuk mengumpulkan, menyiapkan, menyimpan, memproses, mengumumkan, menganalisis, dan/atau menyebarkan informasi."
+    },
+    {
+        "instruction": "Apa makna frasa Telah mempunyai kekuatan hukum tetap dalam UU Paten?",
+        "context": "Glosarium Hukum / UU Nomor 65 Tahun 2024",
+        "response": "Yang dimaksud dengan “telah mempunyai kekuatan hukum tetap” adalah sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Tenaga Kerja.",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Tenaga kerja adalah setiap orang yang mampu melakukan pekerjaan guna menghasilkan barang dan/atau jasa baik untuk memenuhi kebutuhan sendiri maupun untuk masyarakat."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Terdakwa?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Terdakwa adalah seorang tersangka yang dituntut, diperiksa, dan diadili di sidang pengadilan."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Terpidana?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Terpidana adalah seorang yang dipidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap."
+    },
+    {
+        "instruction": "Siapakah yang dimaksud dengan Tersangka?",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Tersangka adalah seorang yang karena perbuatannya atau keadaannya, berdasarkan bukti permulaan, patut diduga sebagai pelaku tindak pidana."
+    },
+    {
+        "instruction": "Jelaskan definisi dari keadaan Tertangkap Tangan.",
+        "context": "Glosarium Hukum / Undang-Undang No. 8 Tahun 1981",
+        "response": "Tertangkap tangan adalah keadaan tertangkapnya seseorang pada waktu sedang melakukan tindak pidana atau segera sesudahnya, atau diserukan khalayak ramai sebagai pelaku, atau ditemukan padanya benda yang menunjukkan keterlibatannya dalam tindak pidana itu."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Transaksi Elektronik?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 11 Tahun 2008",
+        "response": "Transaksi Elektronik adalah perbuatan hukum yang dilakukan dengan menggunakan Komputer, jaringan Komputer, dan/atau media elektronik lainnya."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Undang-Undang menurut sistem hukum Indonesia.",
+        "context": "Glosarium Hukum / Undang-Undang No. 12 Tahun 2011",
+        "response": "Undang-Undang adalah Peraturan Perundangundangan yang dibentuk oleh Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden."
+    },
+    {
+        "instruction": "Sebutkan Unsur-Unsur Perbuatan Melawan Hukum.",
+        "context": "Glosarium Hukum / Pasal 1365 KUH Perdata",
+        "response": "Unsur-unsur perbuatan melawan hukum terdiri dari: 1) Perbuatan melawan hukum; 2) Kerugian; 3) Kesalahan; dan 4) Hubungan kausal antara perbuatan melawan hukum tersebut dengan kerugian."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Upah.",
+        "context": "Glosarium Hukum / Undang-Undang No. 13 Tahun 2003",
+        "response": "Upah adalah hak pekerja/buruh yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari pengusaha atau pemberi kerja kepada pekerja/buruh yang ditetapkan dan dibayarkan menurut suatu perjanjian kerja, kesepakatan, atau peraturan perundang undangan, termasuk tunjangan bagi pekerja/buruh dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Upaya Administratif?",
+        "context": "Glosarium Hukum / Undang-Undang Nomor 30 Tahun 2014",
+        "response": "Upaya Administratif adalah proses penyelesaian sengketa yang dilakukan dalam lingkungan Administrasi Pemerintahan sebagai akibat dikeluarkannya Keputusan dan/atau Tindakan yang merugikan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari istilah hukum Uqubat.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "‘Uqubat adalah hukuman yang dapat dijatuhkan oleh hakim terhadap pelaku Jarimah."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Utang dalam hukum kepailitan.",
+        "context": "Glosarium Hukum / Undang-Undang Kepailitan",
+        "response": "Utang adalah kewajiban yang dinyatakan atau dapat dinyatakan dalam jumlah uang baik dalam mata uang Indonesia maupun mata uang asing, baik secara langsung maupun yang akan timbul di kemudian hari atau kontinjen, yang timbul karena perjanjian atau undang-undang dan yang wajib dipenuhi oleh Debitor dan bila tidak dipenuhi memberi hak kepada Kreditor untuk mendapat pemenuhannya dari harta kekayaan Debitor."
+    },
+    {
+        "instruction": "Apa yang dimaksud dengan Utang yang telah jatuh waktu dan dapat ditagih?",
+        "context": "Glosarium Hukum / Undang-Undang 37 Tahun 2004",
+        "response": "Yang dimaksud dengan \"utang yang telah jatuh waktu dan dapat ditagih\" adalah kewajiban untuk membayar utang yang telah jatuh waktu, baik karena telah diperjanjikan, karena percepatan waktu penagihannya sebagaimana diperjanjikan, karena pengenaan sanksi atau denda oleh instansi yang berwenang, maupun karena putusan pengadilan, arbiter, atau majelis arbitrase."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Validasi Dokumen Elektronik di pengadilan.",
+        "context": "Glosarium Hukum / Perma Nomor 6 Tahun 2022",
+        "response": "Validasi adalah proses mencocokkan, menjamin, dan menyatakan Dokumen Elektronik telah sesuai dengan dokumen asli yang dibuat dan diajukan oleh para pihak ke pengadilan, atau yang dibuat oleh Hakim atau pejabat pengadilan yang berwenang, sehingga berlaku dan memiliki kekuatan hukum dalam proses administrasi dan persidangan perkara."
+    },
+    {
+        "instruction": "Jelaskan doktrin Vicarious liability dalam sistem hukum Indonesia.",
+        "context": "Glosarium Hukum / Doktrin Hukum",
+        "response": "Doktrin Vicarious liability dalam sistem hukum Indonesia lebih dikenal sebagai pertanggungjawaban pengganti atau pertanggungjawaban korporasi, yang merupakan pengecualian dari asas tiada pidana tanpa kesalahan. Doktrin ini menetapkan apabila seseorang agen atau pekerja korporasi bertindak dalam lingkup pekerjaannya dan dengan maksud untuk menguntungkan korporasi, melakukan suatu kejahatan, maka tanggung jawab pidananya dapat dibebankan kepada perusahaan dengan tidak perlu mempertimbangkan apakah perusahaan tersebut secara nyata memperoleh keuntungan atau tidak, atau apakah aktivitas tersebut telah dilarang oleh perusahaan atau tidak."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Wanprestasi.",
+        "context": "Glosarium Hukum / KUH Perdata",
+        "response": "Wanprestasi adalah suatu keadaan di mana debitur tidak memenuhi janjinya atau tidak memenuhi sebagaimana mestinya. Menurut Pasal 1238 KUH Perdata, debitur dinyatakan lalai dengan surat perintah, atau dengan akta sejenis itu, atau berdasarkan kekuatan dari perikatan sendiri, yaitu bila perikatan ini mengakibatkan debitur harus dianggap lalai dengan lewatnya waktu yang ditentukan."
+    },
+    {
+        "instruction": "Jelaskan definisi dari Zina menurut hukum jinayat.",
+        "context": "Glosarium Hukum / Qanun Aceh Nomor 6 Tahun 2014",
+        "response": "Zina adalah persetubuhan antara seorang laki-laki atau lebih dengan seorang perempuan atau lebih tanpa ikatan perkawinan dengan kerelaan kedua belah pihak."
+    }
+]

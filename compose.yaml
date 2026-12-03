@@ -1,0 +1,31 @@
+version: "3.7"
+
+services:
+  app:
+    build:
+      context: .
+      target: app
+    ports:
+      - "0.0.0.0:${DOCKER_APP_PORT:-3000}:80"
+    environment:
+      APP_ENV: "${DOCKER_APP_ENV:-local}"
+      APP_DEBUG: "false"
+      APP_URL: "${DOCKER_APP_URL:-http://20.212.184.139:3000}"
+      MEDIASIKU_APP_KEY: "${DOCKER_APP_KEY:-}"
+      SESSION_COOKIE: mediasiku-docker-session
+    volumes:
+      - app-storage:/var/www/html/storage
+    healthcheck:
+      test:
+        - CMD
+        - php
+        - -r
+        - "exit(@file_get_contents('http://127.0.0.1/up') === false ? 1 : 0);"
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  app-storage:

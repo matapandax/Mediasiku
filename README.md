@@ -2,6 +2,63 @@
 
 Aplikasi mediasi **full Laravel 13 + Blade**. Semua halaman dirender oleh PHP. Tidak membutuhkan React, Node.js, npm, atau Vite. CSS responsif tersedia langsung di `public/css/app.css`.
 
+## Screenshot halaman
+
+Tangkapan layar halaman publik dalam bahasa Indonesia, diambil dari aplikasi yang berjalan pada 3 Desember 2026. Tampilan desktop menggunakan viewport 1440 × 1000; tampilan mobile menggunakan 390 × 844. Gambar mencakup seluruh panjang halaman.
+
+### Beranda
+
+![Beranda Mediasiku](docs/screenshots/beranda.png)
+
+<details>
+<summary>Layanan</summary>
+
+![Halaman layanan](docs/screenshots/layanan.png)
+
+</details>
+
+<details>
+<summary>Tentang</summary>
+
+![Tentang Mediasiku](docs/screenshots/tentang.png)
+
+</details>
+
+<details>
+<summary>Bantuan dan FAQ</summary>
+
+![Bantuan dan FAQ](docs/screenshots/bantuan.png)
+
+</details>
+
+<details>
+<summary>Pustaka referensi</summary>
+
+![Pustaka referensi](docs/screenshots/referensi.png)
+
+</details>
+
+<details>
+<summary>Login</summary>
+
+![Halaman login](docs/screenshots/login.png)
+
+</details>
+
+<details>
+<summary>Registrasi</summary>
+
+![Halaman registrasi](docs/screenshots/registrasi.png)
+
+</details>
+
+<details>
+<summary>Beranda versi mobile</summary>
+
+![Beranda versi mobile](docs/screenshots/beranda-mobile.png)
+
+</details>
+
 ## Kebutuhan
 
 - PHP 8.3+ dengan ekstensi standar Laravel, PDO SQLite, dan Fileinfo.
